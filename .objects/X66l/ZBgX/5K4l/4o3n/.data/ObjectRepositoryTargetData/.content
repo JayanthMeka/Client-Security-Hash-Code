@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UKcT2urnmE6zhrnTWgP4HA" Reference="aaPEX1dPTUadWGGSkJgmLA/4o3n591-L0OlJ3xMxt7BXQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="44b73d57-bc93-4045-8b46-3e67d4ce7aed" CvElementArea="200, 701, 730, 56" CvType="InputBox" DesignTimeRectangle="202, 704, 727, 51" DesignTimeScaleFactor="1.5" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='email' tag='INPUT' type='email' class='form-control ' aaname='Email:' /&gt;" Guid="a18954a5-f55c-4fe2-aabb-3a9c1b69f5d9" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="44b73d57-bc93-4045-8b46-3e67d4ce7aed" CvTextArea="199, 670, 64, 19" CvTextArgument="Email:" CvType="Text" DesignTimeRectangle="202, 666, 63, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Email:' check:innerText='Email:' /&gt;" Guid="367a1e28-0be5-4d4d-810d-4c20364f60a3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="30235f9b0ebb0708e4de6f0a5cf1c578.png" xmlns="">0na8Lan7LEE6z33IJdaaxBA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

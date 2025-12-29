@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Chrome ACME System",
+  "Type": "App",
+  "Id": "X66ljmVPQE24-y8hdBPmcA",
+  "Reference": "aaPEX1dPTUadWGGSkJgmLA/X66ljmVPQE24-y8hdBPmcA",
+  "Created": "2025-12-20T08:01:30.7440833Z",
+  "Updated": "2025-12-20T08:01:44.0653221Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

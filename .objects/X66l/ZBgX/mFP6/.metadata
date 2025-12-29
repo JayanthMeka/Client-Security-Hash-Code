@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Chrome ACME Update Work Items",
+  "Type": "Screen",
+  "Id": "mFP6ndIb-EmRMRUYSigcng",
+  "Reference": "aaPEX1dPTUadWGGSkJgmLA/mFP6ndIb-EmRMRUYSigcng",
+  "ParentRef": "aaPEX1dPTUadWGGSkJgmLA/ZBgXzF59ME-VpuY5tDlPhQ",
+  "Created": "2025-12-20T12:30:31.1502678Z",
+  "Updated": "2025-12-20T12:30:57.4954076Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

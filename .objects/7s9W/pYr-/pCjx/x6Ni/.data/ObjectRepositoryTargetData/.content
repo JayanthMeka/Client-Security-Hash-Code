@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sjU6rHx8UkykSHcUioDFYw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sha1-online.com" CVScreenId="92ee285b-6e03-4b41-8107-7cee4ca015ed" CvTextArea="657, 642, 697, 27" CvType="AnyWordGroup" DesignTimeRectangle="657, 639, 704, 33" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='result-sha1' tag='SPAN' type='' class='' /&gt;" Guid="318de5e1-8e20-4455-b648-e7d1891a9366" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="92ee285b-6e03-4b41-8107-7cee4ca015ed" CvTextArea="555, 644, 84, 25" CvTextArgument="sha1:" CvType="Text" DesignTimeRectangle="555, 643, 84, 25" ElementType="Text" Guid="af7e8c2f-e437-4ff4-9d85-c8a56a4e7e89" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1dc6422a56c6307fa1f7d50f97c83d05.png" xmlns="">0Ke0TNCqZvkWeeMguCvtFcQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

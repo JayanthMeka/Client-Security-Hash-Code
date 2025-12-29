@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9DoTNm-YI0GSJzgndntEfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="101a5f76-780c-4e27-8f01-296543d91bb6" CvTextArea="94, 400, 275, 45" CvTextArgument="Work Items" CvType="Text" DesignTimeRectangle="97, 394, 1710, 74" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header' aaname='*Work Items*' check:innerText='Work Items' /&gt;" Guid="a1962052-33a4-4044-8326-afdfa7d897c9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="101a5f76-780c-4e27-8f01-296543d91bb6" CvTextArea="118, 514, 57, 19" CvTextArgument="Home" CvType="Text" DesignTimeRectangle="119, 513, 56, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Home' href='https://acme-test.uipath.com/home' tag='A' type='' class='' check:innerText='Home' /&gt;" Guid="aec3a7bd-e95a-40a0-a5ce-bdc0075cb072" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3c56a26deed09ffe2dbcbf5a954476d2.png" xmlns="">0OqOmH5C8b0OounCRdFaSuw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

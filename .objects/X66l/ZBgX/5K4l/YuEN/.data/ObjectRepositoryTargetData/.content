@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EEIw8qpmzUy6UQdMzwgKKQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="0cadd9db-92fd-4b2d-ab9c-a3fa4ef98117" CvElementArea="199, 948, 93, 53" CvTextArea="219, 966, 54, 22" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="202, 951, 89, 50" DesignTimeScaleFactor="1.5" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='btn btn-primary' aaname='*Login*' check:innerText='Login' /&gt;" Guid="585d3a7a-f2bc-4a02-a20f-350f40efc071" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0cadd9db-92fd-4b2d-ab9c-a3fa4ef98117" CvTextArea="225, 895, 145, 19" CvTextArgument="Remember Me" CvType="Text" DesignTimeRectangle="227, 891, 143, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='form-check-label' tag='LABEL' type='' aaname='                                         Remember Me                                     ' check:innerText='Remember Me' /&gt;" Guid="d8d063e9-f31c-4173-af2d-9950dea82ca6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="43a32d81e7e6e0aa2ac00b73d592a74b.png" xmlns="">0Rc2lDz0VkEu1DptJevCmsw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

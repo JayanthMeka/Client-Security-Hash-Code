@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Cug2xK1cTkWztJvPpgDSMA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="42839358-4043-4760-945e-7d964715713f" CvElementArea="1610, 781, 39, 39" CvTextArea="1619, 791, 19, 19" CvType="Icon" DesignTimeRectangle="1614, 784, 33, 33" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='page-numbers' tag='A' type='' /&gt;" Guid="4cc3cf11-f9ba-4dc5-8acb-63b1479853fd" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAHISURBVFhH3VixasMwFMzXesjQIUsJpr8QMnXsUMjSD8jSoWOXTsVrhw6hOAQCJiGQwa+cExtF8pNPjlNED45g+6S7yPKT7JFEiJF9Igb8n1DH41F2u51st1vZbDayXq8lz/PqF8c4j+vQ9UFQqP1+X5kiAEvo0S4EVKjD4RAcxibaox8GnaGKonAMriH664IaqizLam7YnQ5B9Iv+NaihbhWoJvrX0Bpq6FumUbuVTihMRrvxLdk2+Z1Q1z5loYSfjYtQqCd2o3ZmskgTSWavLdfCdXYduwjFjdJKPp5TSZIuM1bnjlYTCkuCLXb48yVvj5OTkc+M1Rk0l6QmFNYqW2hylS1lPh1XJncPqUwUM1ZnE/5OKH9dymQxxb8eS/r0Lt+fC7lvNWN1Ls261YTyz6dMXmZzWWar07FqxupcmvOqCVVvPyiyZqzuvO1xQtkiL1kzVnemEyrKkfLPqZ5mrE6bU/6nr6cZq9Oevq46dUHWjNVpdYqq6DVZM1anVXSAnlesGalT1z6A3iWQZqzOu0sA6NEaiPYoAU6oKHeeQHR79BpBdasHg99mgCjf+2oMfSu1W2aiMxQQ3bcEE1F9dbER1fepv8Ivds4GmZLvg1cAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="42839358-4043-4760-945e-7d964715713f" CvElementArea="1663, 781, 41, 39" CvTextArea="1677, 792, 12, 15" CvTextArgument="&gt;" CvType="Button" DesignTimeRectangle="1668, 784, 33, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-label='Next »' tag='A' type='' class='page-numbers' aaname='&amp;gt;' check:innerText='&amp;gt;' /&gt;" Guid="efc81a38-bab3-4a6a-be1b-f9a87eb7227d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ffb326672864c7d7d5d0ea2b22049ecc.png" xmlns="">0o7vglDO46kud7vT0m7J5KA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

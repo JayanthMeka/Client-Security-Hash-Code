@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8t9O-TDGG0iNzghvLsRFhg" Reference="aaPEX1dPTUadWGGSkJgmLA/XCQTz02Hc0a8kDCE8X--XQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/108471547" CVScreenId="13581434-caa5-4bda-b03e-065d2c6aee81" ContentHash="Wvb39g6Y-0aByS7Donl9fw" CvElementArea="862, 856, 232, 47" CvTextArea="905, 869, 171, 22" CvTextArgument="Update Work Item" CvType="Button" DesignTimeRectangle="861, 854, 234, 50" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname=' Update Work Item' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='*Update Work Item' tag='BUTTON' type='button' class='btn btn-default' check:innerText='Update Work Item' /&gt;" Guid="e9f63787-20fe-45ad-98a8-4e5fc6ad2063" ImageBase64="" Reference="aaPEX1dPTUadWGGSkJgmLA/XCQTz02Hc0a8kDCE8X--XQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9736968d2dbad4540eedad058353fcf9.png" xmlns="">0U4RxsqcywEqcYbXH98Pq-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

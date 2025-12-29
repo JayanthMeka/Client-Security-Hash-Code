@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zMGK_QTcskabLIymcZLeFw" Reference="aaPEX1dPTUadWGGSkJgmLA/QynR66hGvkWKJR8-CUuPPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="48e1402e-9a3d-4de7-9118-ef90e3f6f56e" DesignTimeRectangle="261, 626, 41, 23" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="[string.Format(&quot;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl href='{0}' tag='A' /&gt;&quot;, str_WorkIdUrl)]" Guid="e1095c47-bfa1-4094-a318-3acc45aa5ec6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5d4cf04545f665931c7d9e0691771603.png" xmlns="">04eTLu9NYQUWBHwZ18nYr7w</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="str_WorkIdUrl" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

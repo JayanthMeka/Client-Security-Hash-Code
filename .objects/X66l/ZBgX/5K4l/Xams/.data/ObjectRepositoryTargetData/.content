@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2EZA7NMErU2_MD6jU7mwYA" Reference="aaPEX1dPTUadWGGSkJgmLA/XamslOZpR0i4tOna6s-1bA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="7661f198-1e91-4b32-81c3-05ab9daa2a08" CvElementArea="1664, 786, 40, 38" CvTextArea="1676, 797, 15, 13" CvTextArgument="&gt;" CvType="Button" DesignTimeRectangle="1668, 788, 33, 33" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-label='Next »' tag='A' type='' class='page-numbers' aaname='&amp;gt;' check:innerText='&amp;gt;' /&gt;" Guid="13612dd7-eed5-4bb9-a2b0-539252524706" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7661f198-1e91-4b32-81c3-05ab9daa2a08" CvElementArea="1610, 786, 38, 38" CvTextArea="1619, 795, 19, 19" CvType="Icon" DesignTimeRectangle="1614, 788, 33, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='11' class='page-numbers' tag='A' type='' check:innerText='11' /&gt;" Guid="ae50b26f-5b54-4bb9-bec6-7779ff92be90" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAlCAYAAADFniADAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAHISURBVFhH3VixasMwFMzXesjQIUsJpr8QMnXsUMjSD8jSoWOXTsVrhw6hOAQCJiGQwa+cExtF8pNPjlNED45g+6S7yPKT7JFEiJF9Igb8n1DH41F2u51st1vZbDayXq8lz/PqF8c4j+vQ9UFQqP1+X5kiAEvo0S4EVKjD4RAcxibaox8GnaGKonAMriH664IaqizLam7YnQ5B9Iv+NaihbhWoJvrX0Bpq6FumUbuVTihMRrvxLdk2+Z1Q1z5loYSfjYtQqCd2o3ZmskgTSWavLdfCdXYduwjFjdJKPp5TSZIuM1bnjlYTCkuCLXb48yVvj5OTkc+M1Rk0l6QmFNYqW2hylS1lPh1XJncPqUwUM1ZnE/5OKH9dymQxxb8eS/r0Lt+fC7lvNWN1Ls261YTyz6dMXmZzWWar07FqxupcmvOqCVVvPyiyZqzuvO1xQtkiL1kzVnemEyrKkfLPqZ5mrE6bU/6nr6cZq9Oevq46dUHWjNVpdYqq6DVZM1anVXSAnlesGalT1z6A3iWQZqzOu0sA6NEaiPYoAU6oKHeeQHR79BpBdasHg99mgCjf+2oMfSu1W2aiMxQQ3bcEE1F9dbER1fepv8Ivds4GmZLvg1cAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="22a253508b248c04e84984dfb4e272d4.png" xmlns="">0-xvvSet07kCCDPdtB7Gi5Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

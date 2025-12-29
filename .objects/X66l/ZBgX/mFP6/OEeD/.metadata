@@ -1,0 +1,17 @@
+﻿{
+  "Name": "New Status",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "OEeDTNW8gk-OAtEAbXYr_A",
+  "Reference": "aaPEX1dPTUadWGGSkJgmLA/OEeDTNW8gk-OAtEAbXYr_A",
+  "ParentRef": "aaPEX1dPTUadWGGSkJgmLA/mFP6ndIb-EmRMRUYSigcng",
+  "Created": "2025-12-20T12:40:20.9740656Z",
+  "Updated": "2025-12-20T12:42:00.7951463Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

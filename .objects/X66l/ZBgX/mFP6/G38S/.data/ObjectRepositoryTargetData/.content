@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1vb07GHvkUadUy76IRb2wA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/108471554" CVScreenId="c003527c-6d33-4e39-a594-d178b9dc0083" CvElementArea="77, 730, 239, 54" CvTextArea="124, 745, 170, 24" CvTextArgument="Update Work Item" CvType="Button" DesignTimeRectangle="80, 731, 233, 50" DesignTimeScaleFactor="1.5" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='buttonUpdate' tag='BUTTON' type='button' class='btn btn-default' aaname=' Update Work Item' check:text='Update Work Item' /&gt;" Guid="43e85006-06cb-48ef-a5ea-2a663b6acf03" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='WI-Update' title='ACME System 1' url='https://acme-test.uipath.com/work-items/update/*' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c003527c-6d33-4e39-a594-d178b9dc0083" CvTextArea="78, 625, 121, 19" CvTextArgument="New Status:" CvType="Text" DesignTimeRectangle="80, 621, 120, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='New Status:' tag='LABEL' type='' class='' check:innerText='New Status:' /&gt;" Guid="e2954b41-72c0-4ef0-871c-e6b66fb3ec2b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4534abdd33fbe0e0396cd4dd11dbe52b.png" xmlns="">0P-SGlYqi30KeVk575kkPRw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

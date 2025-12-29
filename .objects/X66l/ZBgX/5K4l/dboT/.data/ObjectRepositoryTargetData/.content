@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2zLxXILFx0qdo4RZtvOhsA" Reference="aaPEX1dPTUadWGGSkJgmLA/dboT3r7AKE-I6oDRdyzXvA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="7a7b8429-1adb-4144-839a-69142d536b64" CvTextArea="443, 815, 106, 19" CvTextArgument="108471547" CvType="Text" DesignTimeRectangle="443, 814, 106, 19" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzyMatches="10000" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl isleaf='1' type='' tag='TD' class='' aaname='{0}' /&gt;&quot;, Str_WorkID)]" Guid="a2733301-c1dc-4270-984b-46e94c106815" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bc170c8dc8fb0be75a5c45750f2a6e36.png" xmlns="">0mB2UKR0OvkKOK4SdtrSQIw</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="Str_WorkID" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

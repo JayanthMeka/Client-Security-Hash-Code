@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZOM-kgtZFkeEmUC3Q-7_Fg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sha1-online.com" CVScreenId="01cf24cd-5d3f-4178-9f8e-c90f8fc4c8f6" CvElementArea="686, 487, 499, 34" CvType="InputBox" DesignTimeRectangle="686, 488, 499, 32" DesignTimeScaleFactor="1.5" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='textToHashId' tag='INPUT' type='text' class='' aaname='' /&gt;" Guid="596b09cf-e039-4a4f-9f8c-a9a926c692db" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="01cf24cd-5d3f-4178-9f8e-c90f8fc4c8f6" CvElementArea="1182, 487, 74, 34" CvTextArea="1196, 492, 48, 19" CvTextArgument="hash" CvType="Button" DesignTimeRectangle="1185, 488, 71, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='submit' class='' aaname='hash' check:text='hash' /&gt;" Guid="eb9dc1f7-01d0-4f40-8d28-371da9ae020c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e704ba4a46c53429d6c7891daef14b57.png" xmlns="">0elNfACBsOkm_sf_AVeR08A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

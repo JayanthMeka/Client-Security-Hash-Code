@@ -1,0 +1,17 @@
+﻿{
+  "Name": "SHA Code",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "x6Nih0i-E0adv3kbhudLoQ",
+  "Reference": "aaPEX1dPTUadWGGSkJgmLA/x6Nih0i-E0adv3kbhudLoQ",
+  "ParentRef": "aaPEX1dPTUadWGGSkJgmLA/pCjxJD0_8EiNrJEFdljROg",
+  "Created": "2025-12-20T11:16:38.0160885Z",
+  "Updated": "2025-12-20T11:18:15.8057513Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

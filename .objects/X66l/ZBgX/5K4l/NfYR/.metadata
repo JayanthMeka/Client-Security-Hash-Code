@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Client Country",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NfYR2R3SZkCUJFRmLkijFw",
+  "Reference": "aaPEX1dPTUadWGGSkJgmLA/NfYR2R3SZkCUJFRmLkijFw",
+  "ParentRef": "aaPEX1dPTUadWGGSkJgmLA/5K4lbvgyD0iw4b4CbwlqnQ",
+  "Created": "2025-12-20T11:00:06.5868069Z",
+  "Updated": "2025-12-20T11:00:06.5868069Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
